@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "skill_id": "1aa426df-7868-4f51-8412-55872cd001e6",
+  "path": "grill-me",
+  "path_key": "grill-me",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/grill-me",
+    "subpath": "skills/productivity/grill-me",
+    "branch": null,
+    "revision": "558baad362af1352fb24c7998d758ba15ed8d581"
+  }
+}
